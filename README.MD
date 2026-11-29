@@ -79,8 +79,8 @@ flowchart LR
 **1. 克隆项目，创建虚拟环境**
 
 ```bash
-git clone https://github.com/Zhucheng-Pan/doc-qa-rag.git
-cd doc-qa-rag
+git clone https://github.com/Zhucheng-Pan/suzhou-talent-policy-rag.git
+cd suzhou-talent-policy-rag
 python -m venv venv
 venv\Scripts\activate          # Windows
 # source venv/bin/activate     # macOS / Linux
